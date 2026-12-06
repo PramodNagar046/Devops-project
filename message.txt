@@ -1,1 +1,1 @@
-Welcome t cloud computing
+Welcome to AWS cloud and DevOPs Training
